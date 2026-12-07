@@ -10,8 +10,8 @@
 :root {
   --bg-page: #F3F0FA;
   --bg-card: #E4DDF5;
-  --text-main: #493A68;
-  --text-muted: rgba(73, 58, 104, 0.8);
+  --text-main: #33264D;
+  --text-muted: #493A68;
   --accent: #9678C7;
 
   --border-subtle: rgba(150, 120, 199, 0.28);
@@ -208,6 +208,7 @@ button {
 
 .body-lg {
   font-size: 1.05rem;
+  font-weight: 500;
   line-height: 1.75;
   margin: 0 0 28px;
   color: var(--text-muted);
