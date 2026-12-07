@@ -13,7 +13,7 @@
         'Integrated transformer-based language modeling for diagnostic report interpretation.'
       ],
       tags: ['MedGemma', 'CNN', 'Transformers', 'MRI Data', 'Clinical NLP', 'Python'],
-      repoUrl: 'https://github.com/Indhuja-s'
+      repoUrl: 'https://github.com/Indhuja-s/Med-Gemma'
     },
     medivoice: {
       category: 'NLP & VOICE · ACADEMIC PROJECT',
@@ -93,10 +93,31 @@
 
   if (observedSections.length > 0) {
     let ticking = false;
+    let lockedHref = '';
+    let lockTimer = null;
+
+    const setActiveHref = (activeHref) => {
+      navLinks.forEach((link) => {
+        link.classList.toggle('is-active', link.getAttribute('href') === activeHref);
+      });
+    };
 
     const updateActiveNav = () => {
       ticking = false;
-      const anchorY = 150;
+      if (lockedHref) {
+        setActiveHref(lockedHref);
+        return;
+      }
+
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+      if (atBottom) {
+        const lastSec = observedSections[observedSections.length - 1];
+        setActiveHref(`#${lastSec.id}`);
+        return;
+      }
+
+      const anchorY = 160;
       let currentId = '';
 
       observedSections.forEach((sec) => {
@@ -106,11 +127,21 @@
         }
       });
 
-      const activeHref = currentId ? `#${currentId}` : '';
-      navLinks.forEach((link) => {
-        link.classList.toggle('is-active', link.getAttribute('href') === activeHref);
-      });
+      setActiveHref(currentId ? `#${currentId}` : '');
     };
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        const href = link.getAttribute('href') || '';
+        lockedHref = href;
+        setActiveHref(href);
+        window.clearTimeout(lockTimer);
+        lockTimer = window.setTimeout(() => {
+          lockedHref = '';
+          updateActiveNav();
+        }, 700);
+      });
+    });
 
     const onScroll = () => {
       if (!ticking) {
@@ -201,7 +232,7 @@
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
       link.className = 'btn btn-espresso btn-sm';
-      link.textContent = 'Visit GitHub Profile ↗';
+      link.textContent = data.repoUrl.includes('/Med-Gemma') ? 'Open Med-Gemma Repo ↗' : 'Visit GitHub Profile ↗';
       modalActions.appendChild(link);
     }
 
