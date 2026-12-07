@@ -66,7 +66,7 @@
     });
 
     window.addEventListener('resize', () => {
-      if (window.innerWidth > 768) {
+      if (window.innerWidth > 960) {
         setDrawerOpen(false);
       }
     });
@@ -83,21 +83,36 @@
     })
     .filter(Boolean);
 
-  if ('IntersectionObserver' in window && observedSections.length > 0) {
-    const navObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const activeHref = `#${entry.target.id}`;
-          navLinks.forEach((link) => {
-            link.classList.toggle('is-active', link.getAttribute('href') === activeHref);
-          });
-        });
-      },
-      { rootMargin: '-35% 0px -55% 0px' }
-    );
+  if (observedSections.length > 0) {
+    let ticking = false;
 
-    observedSections.forEach((sec) => navObserver.observe(sec));
+    const updateActiveNav = () => {
+      ticking = false;
+      const anchorY = 150;
+      let currentId = '';
+
+      observedSections.forEach((sec) => {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top <= anchorY) {
+          currentId = sec.id;
+        }
+      });
+
+      const activeHref = currentId ? `#${currentId}` : '';
+      navLinks.forEach((link) => {
+        link.classList.toggle('is-active', link.getAttribute('href') === activeHref);
+      });
+    };
+
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateActiveNav);
+      }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    updateActiveNav();
   }
 
   /* ------------------------------------------------------------------------
