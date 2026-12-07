@@ -94,12 +94,19 @@
   if (observedSections.length > 0) {
     let ticking = false;
     let lockedHref = '';
-    let lockTimer = null;
+    let lockIdleTimer = null;
+    let lockMaxTimer = null;
 
     const setActiveHref = (activeHref) => {
       navLinks.forEach((link) => {
         link.classList.toggle('is-active', link.getAttribute('href') === activeHref);
       });
+    };
+
+    const clearLock = () => {
+      lockedHref = '';
+      window.clearTimeout(lockIdleTimer);
+      window.clearTimeout(lockMaxTimer);
     };
 
     const updateActiveNav = () => {
@@ -109,10 +116,14 @@
         return;
       }
 
-      const atBottom =
-        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
-      if (atBottom) {
-        const lastSec = observedSections[observedSections.length - 1];
+      const lastSec = observedSections[observedSections.length - 1];
+      const docHeight = Math.max(
+        document.documentElement.scrollHeight,
+        document.body ? document.body.scrollHeight : 0
+      );
+      const atBottom = Math.ceil(window.innerHeight + window.scrollY) >= docHeight - 100;
+      const lastRect = lastSec.getBoundingClientRect();
+      if (atBottom || lastRect.top <= window.innerHeight * 0.58) {
         setActiveHref(`#${lastSec.id}`);
         return;
       }
@@ -133,17 +144,29 @@
     navLinks.forEach((link) => {
       link.addEventListener('click', () => {
         const href = link.getAttribute('href') || '';
+        clearLock();
         lockedHref = href;
         setActiveHref(href);
-        window.clearTimeout(lockTimer);
-        lockTimer = window.setTimeout(() => {
-          lockedHref = '';
+        lockIdleTimer = window.setTimeout(() => {
+          clearLock();
           updateActiveNav();
-        }, 700);
+        }, 250);
+        lockMaxTimer = window.setTimeout(() => {
+          clearLock();
+          updateActiveNav();
+        }, 1600);
       });
     });
 
     const onScroll = () => {
+      if (lockedHref) {
+        window.clearTimeout(lockIdleTimer);
+        lockIdleTimer = window.setTimeout(() => {
+          clearLock();
+          updateActiveNav();
+        }, 160);
+        return;
+      }
       if (!ticking) {
         ticking = true;
         window.requestAnimationFrame(updateActiveNav);

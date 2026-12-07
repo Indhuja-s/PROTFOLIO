@@ -46,7 +46,7 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
-/* Crisp #F3F0FA Page Background with Unique Frosted Glass Ribbon Artwork */
+/* Crisp #F3F0FA Page Background with Fixed Viewport Glass Ribbon Layer */
 body {
   margin: 0;
   font-family: var(--font-sans);
@@ -54,15 +54,23 @@ body {
   line-height: 1.65;
   color: var(--text-main);
   background-color: var(--bg-page);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--bg-page);
   background-image:
-    linear-gradient(180deg, rgba(243, 240, 250, 0.28) 0%, rgba(243, 240, 250, 0.2) 100%),
+    linear-gradient(180deg, rgba(243, 240, 250, 0.2) 0%, rgba(243, 240, 250, 0.14) 100%),
     url("../assets/images/portfolio-bg.jpg");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
-  background-attachment: fixed;
-  overflow-x: clip;
-  -webkit-font-smoothing: antialiased;
 }
 
 img {
@@ -379,7 +387,7 @@ button {
 }
 
 .nav-link:hover {
-  background-color: var(--bg-page);
+  background-color: rgba(150, 120, 199, 0.22);
   color: var(--text-main);
 }
 
@@ -1510,10 +1518,6 @@ button {
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 1024px) {
-  body {
-    background-attachment: scroll;
-  }
-
   .hero-grid,
   .editorial-split,
   .contact-grid,
@@ -1552,6 +1556,10 @@ button {
 }
 
 @media (max-width: 768px) {
+  body::before {
+    background-position: 18% 15%;
+  }
+
   html {
     scroll-padding-top: 84px;
   }
