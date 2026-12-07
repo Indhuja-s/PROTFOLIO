@@ -121,7 +121,7 @@ button {
 
 /* Layout & Typography Helpers */
 .container {
-  width: min(1180px, 100% - 40px);
+  width: min(1440px, 100% - clamp(32px, 6vw, 96px));
   margin-inline: auto;
 }
 
@@ -389,30 +389,9 @@ button {
 }
 
 .nav-actions {
-  display: flex;
+  display: none;
   align-items: center;
   gap: 8px;
-}
-
-.nav-icon-btn {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  background: var(--bg-card);
-  border: 1px solid var(--border-card);
-  color: var(--text-main);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition: background-color var(--transition), color var(--transition), border-color var(--transition), transform var(--transition), box-shadow var(--transition);
-}
-
-.nav-icon-btn:hover {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--bg-page);
-  transform: translateY(-2px);
-  box-shadow: 0 0 16px rgba(150, 120, 199, 0.45);
 }
 
 .menu-toggle {
@@ -484,8 +463,8 @@ button {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.14fr 0.86fr;
-  gap: clamp(36px, 5vw, 72px);
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: clamp(36px, 5vw, 88px);
   align-items: center;
 }
 
@@ -535,7 +514,7 @@ button {
 }
 
 .hero-lead {
-  max-width: 58ch;
+  max-width: 62ch;
   margin: 0 0 30px;
   color: var(--text-muted);
   font-size: 1.03rem;
@@ -574,7 +553,7 @@ button {
 /* Circular Glowing Portrait */
 .hero-visual {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
 }
 
 .portrait-circle-stage {
@@ -1542,6 +1521,7 @@ button {
 
   .hero-visual {
     order: -1;
+    justify-content: center;
   }
 }
 
@@ -1550,6 +1530,7 @@ button {
     display: none;
   }
 
+  .nav-actions,
   .menu-toggle {
     display: flex;
   }
