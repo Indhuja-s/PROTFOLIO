@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Indhuja S — AI/ML Engineer and B.Tech Artificial Intelligence &amp; Data Science student building multimodal medical systems, voice interfaces, and full-stack software." />
+  <meta name="theme-color" content="#F3F0FA" />
+  <title>Indhuja S — AI/ML Engineer Portfolio</title>
+
+  <!-- Typography: Syne (Display), Instrument Serif (Editorial Accent), Plus Jakarta Sans (Body), JetBrains Mono (Technical) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-mark" aria-label="Indhuja S Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">INDHUJA<span class="brand-accent">.S</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-nav-link">01. About</a>
+        <a href="#experience" class="mobile-nav-link">02. Experience</a>
+        <a href="#projects" class="mobile-nav-link">03. Projects</a>
+        <a href="#skills" class="mobile-nav-link">04. Skills</a>
+        <a href="#education" class="mobile-nav-link">05. Education &amp; Honors</a>
+        <a href="#contact" class="mobile-nav-link">06. Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-pill glow-box">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono-text">AI/ML ENGINEER &middot; B.TECH AI &amp; DS &rsquo;27</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="font-display">Designing</span>
+            <span class="font-serif-italic text-espresso-soft">Data-Driven</span>
+            <span class="font-display">Applications</span>
+            <span class="hero-sub-line font-sans">with Machine Learning &amp; Full-Stack Craft.</span>
+          </h1>
+
+          <p class="hero-lead">
+            I&rsquo;m <strong>Indhuja S</strong>, a B.Tech student in Artificial Intelligence and Data Science at Kongu
+            Engineering College. I build predictive models, multimodal clinical tools, and full-stack software
+            focused on clarity and reliability.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-espresso btn-lg">
+              <span>Explore Projects</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-espresso btn-lg">
+              <span>Get in Touch</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M4 6h16v12H4z" stroke-linejoin="round" />
+                <path d="M4 7l8 6 8-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta-bar">
+            <a href="https://github.com/Indhuja-s" target="_blank" rel="noopener noreferrer"
+              class="social-chip glow-box">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+              <span>github.com/Indhuja-s</span>
+            </a>
+            <a href="https://www.linkedin.com/in/indhuja-selvarasu-ai-kec" target="_blank" rel="noopener noreferrer"
+              class="social-chip glow-box">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:indhujas.22aid@kongu.edu" class="social-chip glow-box">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7L12 13L21 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>indhujas.22aid@kongu.edu</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Circular Glowing Portrait Showcase -->
+        <div class="hero-visual reveal">
+          <div class="portrait-circle-stage">
+            <div class="portrait-glow-aura" aria-hidden="true"></div>
+            <div class="portrait-orbit-ring" aria-hidden="true"></div>
+
+            <figure class="portrait-circle-wrap">
+              <img src="assets/images/indhuja-portrait.png" alt="Portrait of Indhuja S, AI/ML Engineer" width="800"
+                height="800" class="portrait-circle-img" />
+            </figure>
+
+            <div class="portrait-badge-pill glow-box">
+              <div>
+                <span class="caption-name">INDHUJA S</span>
+                <span class="caption-role mono-text">AI / ML &amp; FULL STACK</span>
+              </div>
+              <span class="caption-badge mono-text">CGPA 7.92</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT & INTERNSHIP EXPERIENCE -->
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-left reveal">
+            <span class="section-index mono-text text-espresso-soft">01 / PROFILE &amp; OBJECTIVE</span>
+            <h2 class="section-heading text-espresso">
+              Turning <span class="font-serif-italic">Data Science</span> into dependable software.
+            </h2>
+            <p class="body-lg text-espresso-muted">
+              Pursuing a B.Tech at Kongu Engineering College, Erode (Class of 2027), I bridge Python, SQL, and web
+              development with applied research. My focus lies in converting fine-tuned clinical vision models and
+              speech pipelines into intuitive products that solve practical problems.
+            </p>
+
+            <div class="kpi-strip">
+              <div class="kpi-card glow-box">
+                <span class="kpi-value font-display">7.92<small>/10</small></span>
+                <span class="kpi-label mono-text">B.TECH CGPA</span>
+              </div>
+              <div class="kpi-card glow-box">
+                <span class="kpi-value font-display">03</span>
+                <span class="kpi-label mono-text">CORE BUILDS</span>
+              </div>
+              <div class="kpi-card glow-box">
+                <span class="kpi-value font-display">2027</span>
+                <span class="kpi-label mono-text">GRADUATION</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="editorial-right reveal" id="experience">
+            <div class="experience-card glow-box">
+              <div class="exp-header">
+                <div>
+                  <span class="mono-text exp-tag">02 / INDUSTRY INTERNSHIP</span>
+                  <h3 class="exp-role">Full Stack Developer Intern</h3>
+                  <p class="exp-company">Coptercode</p>
+                </div>
+                <span class="exp-period mono-text">Jul &ndash; Aug 2026</span>
+              </div>
+
+              <div class="exp-divider" aria-hidden="true"></div>
+
+              <ul class="exp-highlights">
+                <li>
+                  <span class="bullet-cream" aria-hidden="true"></span>
+                  <span>Developed an <strong>automated slide-creation platform</strong> that generates structured decks
+                    around user-specified topics and professional roles.</span>
+                </li>
+                <li>
+                  <span class="bullet-cream" aria-hidden="true"></span>
+                  <span>Built <strong>dynamic layout customization</strong> tailored to specific client requirements and
+                    target audiences.</span>
+                </li>
+                <li>
+                  <span class="bullet-cream" aria-hidden="true"></span>
+                  <span>Delivered responsive <strong>frontend interfaces and backend services</strong> across the
+                    end-to-end application lifecycle.</span>
+                </li>
+              </ul>
+
+              <div class="exp-footer">
+                <div class="tech-pills">
+                  <span class="pill-dark mono-text">Full Stack</span>
+                  <span class="pill-dark mono-text">Generative AI</span>
+                  <span class="pill-dark mono-text">API &amp; UI</span>
+                </div>
+                <a href="https://github.com/Indhuja-s" target="_blank"
+                  rel="noopener noreferrer" class="repo-link">
+                  <span>View GitHub Profile</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PROJECTS SHOWCASE (Horizontal Editorial Architecture Stack) -->
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <div class="section-header-narrow reveal">
+          <span class="section-index mono-text text-espresso-soft">03 / FEATURED WORK</span>
+          <h2 class="section-heading text-espresso">
+            Selected <span class="font-serif-italic">Projects</span>
+          </h2>
+          <p class="body-lg text-espresso-muted">
+            End-to-end builds spanning multimodal medical imaging, conversational voice scheduling, and automated slide generation.
+          </p>
+        </div>
+
+        <div class="projects-showcase" id="projects-grid">
+          <!-- Project 01: MedGemma -->
+          <article class="project-row-card glow-box reveal">
+            <div class="project-row-main">
+              <div class="project-row-head">
+                <span class="project-index-num font-display">01</span>
+                <div>
+                  <span class="project-domain mono-text">ACADEMIC PROJECT &middot; MULTIMODAL DIAGNOSTICS</span>
+                  <h3 class="project-title">MedGemma &ndash; Multimodal Medical System</h3>
+                </div>
+              </div>
+
+              <p class="project-desc">
+                Fine-tuned MedGemma on MRI scans and patient records, pairing convolutional neural networks with transformer models for pathology classification and diagnostic report analysis.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag-mono">MedGemma</span>
+                <span class="tag-mono">CNN</span>
+                <span class="tag-mono">Transformers</span>
+                <span class="tag-mono">MRI Imaging</span>
+              </div>
+
+              <div class="project-actions project-actions-split">
+                <button type="button" class="btn-link-cream project-detail-trigger" data-project="medgemma">
+                  <span>Inspect Architecture</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <a href="https://github.com/Indhuja-s" target="_blank" rel="noopener noreferrer" class="mono-link">
+                  github.com/Indhuja-s &nearr;
+                </a>
+              </div>
+            </div>
+
+            <div class="project-row-visual" aria-hidden="true">
+              <svg class="arch-svg" viewBox="0 0 360 160" fill="none">
+                <rect x="20" y="42" width="76" height="76" rx="12" stroke="#493A68" stroke-opacity="0.38" stroke-width="1.5" />
+                <circle cx="58" cy="74" r="18" stroke="#9678C7" stroke-width="2" />
+                <path d="M46 74H70M58 62V86" stroke="#493A68" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M96 80H138" stroke="#9678C7" stroke-width="2" stroke-dasharray="4 4" />
+                <rect x="138" y="30" width="96" height="100" rx="14" fill="#F3F0FA" fill-opacity="0.72" stroke="#9678C7" stroke-width="1.5" />
+                <text x="186" y="76" text-anchor="middle" fill="#493A68" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">MedGemma</text>
+                <text x="186" y="95" text-anchor="middle" fill="#9678C7" font-family="JetBrains Mono, monospace" font-size="9">CNN + Transformer</text>
+                <path d="M234 80H270" stroke="#9678C7" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="4 4" />
+                <rect x="270" y="42" width="70" height="76" rx="12" stroke="#493A68" stroke-opacity="0.38" stroke-width="1.5" />
+                <path d="M286 64H324M286 80H318M286 96H310" stroke="#493A68" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+          </article>
+
+          <!-- Project 02: MediVoice -->
+          <article class="project-row-card glow-box reveal">
+            <div class="project-row-main">
+              <div class="project-row-head">
+                <span class="project-index-num font-display">02</span>
+                <div>
+                  <span class="project-domain mono-text">ACADEMIC PROJECT &middot; CONVERSATIONAL SCHEDULING</span>
+                  <h3 class="project-title">MediVoice &ndash; Voice Healthcare Booking</h3>
+                </div>
+              </div>
+
+              <p class="project-desc">
+                Created a voice-first medical appointment portal combining automatic speech recognition, text search, and real-time slot scheduling for smoother patient access.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag-mono">NLP</span>
+                <span class="tag-mono">Speech Recognition</span>
+                <span class="tag-mono">Live Scheduling</span>
+                <span class="tag-mono">Python</span>
+              </div>
+
+              <div class="project-actions project-actions-split">
+                <button type="button" class="btn-link-cream project-detail-trigger" data-project="medivoice">
+                  <span>Inspect Architecture</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <a href="https://github.com/Indhuja-s" target="_blank" rel="noopener noreferrer" class="mono-link">
+                  github.com/Indhuja-s &nearr;
+                </a>
+              </div>
+            </div>
+
+            <div class="project-row-visual" aria-hidden="true">
+              <svg class="arch-svg" viewBox="0 0 360 160" fill="none">
+                <path d="M36 80V80M52 64V96M68 48V112M84 58V102M100 40V120M116 62V98M132 72V88" stroke="#493A68" stroke-width="4" stroke-linecap="round" />
+                <path d="M148 80H182" stroke="#9678C7" stroke-width="2" stroke-dasharray="4 4" />
+                <rect x="182" y="38" width="84" height="84" rx="42" fill="#F3F0FA" fill-opacity="0.72" stroke="#9678C7" stroke-width="1.5" />
+                <text x="224" y="77" text-anchor="middle" fill="#493A68" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">NLP</text>
+                <text x="224" y="94" text-anchor="middle" fill="#9678C7" font-family="JetBrains Mono, monospace" font-size="9">Speech Engine</text>
+                <path d="M266 80H292" stroke="#9678C7" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="4 4" />
+                <rect x="292" y="44" width="52" height="72" rx="10" stroke="#493A68" stroke-opacity="0.38" stroke-width="1.5" />
+                <path d="M304 64H332M308 82L316 90L330 74" stroke="#9678C7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </article>
+
+          <!-- Project 03: Coptercode AI Presentation Generator -->
+          <article class="project-row-card glow-box reveal">
+            <div class="project-row-main">
+              <div class="project-row-head">
+                <span class="project-index-num font-display">03</span>
+                <div>
+                  <span class="project-domain mono-text">INTERNSHIP BUILD &middot; GENERATIVE WEB PLATFORM</span>
+                  <h3 class="project-title">Role-Adaptive Presentation Studio</h3>
+                </div>
+              </div>
+
+              <p class="project-desc">
+                Co-engineered at Coptercode to transform concise topic prompts and speaker roles into polished slide decks styled automatically for each audience.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag-mono">Frontend &amp; Backend</span>
+                <span class="tag-mono">Template Engine</span>
+                <span class="tag-mono">Role-Aware</span>
+              </div>
+
+              <div class="project-actions project-actions-split">
+                <button type="button" class="btn-link-cream project-detail-trigger" data-project="slides">
+                  <span>Inspect Details</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <a href="https://github.com/Indhuja-s" target="_blank" rel="noopener noreferrer" class="mono-link">
+                  github.com/Indhuja-s &nearr;
+                </a>
+              </div>
+            </div>
+
+            <div class="project-row-visual" aria-hidden="true">
+              <svg class="arch-svg" viewBox="0 0 360 160" fill="none">
+                <rect x="28" y="34" width="120" height="92" rx="10" stroke="#493A68" stroke-opacity="0.38" stroke-width="1.5" />
+                <rect x="42" y="48" width="52" height="10" rx="3" fill="#9678C7" />
+                <rect x="42" y="68" width="90" height="8" rx="3" fill="#493A68" fill-opacity="0.55" />
+                <rect x="42" y="84" width="72" height="8" rx="3" fill="#493A68" fill-opacity="0.28" />
+                <path d="M148 80H194" stroke="#9678C7" stroke-width="2" stroke-dasharray="4 4" />
+                <rect x="194" y="28" width="136" height="104" rx="12" fill="#F3F0FA" fill-opacity="0.72" stroke="#9678C7" stroke-width="1.5" />
+                <rect x="210" y="44" width="104" height="30" rx="6" stroke="#493A68" stroke-opacity="0.35" stroke-width="1.2" />
+                <rect x="210" y="84" width="48" height="32" rx="6" fill="#9678C7" fill-opacity="0.24" />
+                <rect x="266" y="84" width="48" height="32" rx="6" fill="#493A68" fill-opacity="0.22" />
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TECHNICAL SKILLS BENTO -->
+    <section id="skills" class="section-pad">
+      <div class="container">
+        <div class="section-header-narrow reveal">
+          <span class="section-index mono-text text-espresso-soft">04 / TECHNICAL STACK</span>
+          <h2 class="section-heading text-espresso">
+            Core Engineering <span class="font-serif-italic">Capabilities</span>
+          </h2>
+          <p class="body-lg text-espresso-muted">
+            A focused toolkit spanning Python, predictive modeling, relational databases, web fundamentals, and
+            collaborative version control.
+          </p>
+        </div>
+
+        <div class="skills-bento-grid">
+          <div class="skill-bento-card glow-box reveal">
+            <div class="skill-card-head">
+              <span class="skill-num mono-text">01</span>
+              <span class="skill-cat mono-text">PROGRAMMING</span>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <p class="skill-copy">Primary language for predictive modeling, model fine-tuning, language pipelines, and
+              backend logic.</p>
+          </div>
+
+          <div class="skill-bento-card glow-box reveal">
+            <div class="skill-card-head">
+              <span class="skill-num mono-text">02</span>
+              <span class="skill-cat mono-text">INTELLIGENCE</span>
+            </div>
+            <h3 class="skill-name">Machine Learning</h3>
+            <p class="skill-copy">Applied deep learning across CNNs, Transformers, MedGemma adaptation, and speech
+              processing.</p>
+          </div>
+
+          <div class="skill-bento-card glow-box reveal">
+            <div class="skill-card-head">
+              <span class="skill-num mono-text">03</span>
+              <span class="skill-cat mono-text">WEB TECHNOLOGIES</span>
+            </div>
+            <h3 class="skill-name">HTML &amp; CSS</h3>
+            <p class="skill-copy">Semantic markup, responsive grid architecture, and refined visual styling for modern
+              interfaces.</p>
+          </div>
+
+          <div class="skill-bento-card glow-box reveal">
+            <div class="skill-card-head">
+              <span class="skill-num mono-text">04</span>
+              <span class="skill-cat mono-text">QUERY LANGUAGE</span>
+            </div>
+            <h3 class="skill-name">SQL</h3>
+            <p class="skill-copy">Structured data querying, schema design, and reliable retrieval for scheduling and
+              clinical records.</p>
+          </div>
+
+          <div class="skill-bento-card glow-box reveal">
+            <div class="skill-card-head">
+              <span class="skill-num mono-text">05</span>
+              <span class="skill-cat mono-text">CORE SUBJECT</span>
+            </div>
+            <h3 class="skill-name">DBMS</h3>
+            <p class="skill-copy">Database management principles covering normalization, indexing strategies, and
+              transactional integrity.</p>
+          </div>
+
+          <div class="skill-bento-card glow-box reveal">
+            <div class="skill-card-head">
+              <span class="skill-num mono-text">06</span>
+              <span class="skill-cat mono-text">DEVELOPER TOOLS</span>
+            </div>
+            <h3 class="skill-name">Git &amp; GitHub</h3>
+            <p class="skill-copy">Branch-based collaboration, version tracking, and clean repository maintenance across
+              team builds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EDUCATION & ACHIEVEMENTS -->
+    <section id="education" class="section-pad">
+      <div class="container">
+        <div class="edu-achieve-grid">
+          <!-- Education Column -->
+          <div class="reveal">
+            <div class="col-head-plain">
+              <span class="section-index mono-text text-espresso-soft">05 / ACADEMIC JOURNEY</span>
+              <h2 class="section-heading text-espresso">
+                Education <span class="font-serif-italic">Timeline</span>
+              </h2>
+            </div>
+
+            <div class="timeline-list">
+              <div class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-card glow-box">
+                  <div class="timeline-meta">
+                    <span class="mono-text text-cream">EXPECTED GRADUATION: 2027</span>
+                    <span class="score-pill mono-text">CGPA: 7.92 / 10</span>
+                  </div>
+                  <h3 class="timeline-title">B.Tech &ndash; Artificial Intelligence and Data Science</h3>
+                  <p class="timeline-org">Kongu Engineering College, Erode</p>
+                  <p class="timeline-note">Specializing in predictive algorithms, database systems, and applied software
+                    development.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-card glow-box">
+                  <div class="timeline-meta">
+                    <span class="mono-text text-cream">HIGHER SECONDARY (HSC)</span>
+                    <span class="score-pill mono-text">SCORE: 87.67%</span>
+                  </div>
+                  <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+                  <p class="timeline-org">Malar Matric Higher Secondary School</p>
+                  <p class="timeline-note">Completed higher secondary schooling with strong performance in mathematics and analytical sciences.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-card glow-box">
+                  <div class="timeline-meta">
+                    <span class="mono-text text-cream">SECONDARY SCHOOL (SSLC)</span>
+                    <span class="score-pill mono-text">SCORE: 93%</span>
+                  </div>
+                  <h3 class="timeline-title">Secondary School Leaving Certificate (SSLC)</h3>
+                  <p class="timeline-org">Malar Matric Higher Secondary School</p>
+                  <p class="timeline-note">Established a strong academic track record across core quantitative and science subjects.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievements Column -->
+          <div class="reveal">
+            <div class="col-head-plain">
+              <span class="section-index mono-text text-espresso-soft">06 / RECOGNITION</span>
+              <h2 class="section-heading text-espresso">
+                Honors <span class="font-serif-italic">&amp; Hackathons</span>
+              </h2>
+            </div>
+
+            <div class="achievements-stack">
+              <div class="achievement-card glow-box">
+                <div class="achievement-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L15 8.5L22 9.3L17 14L18.3 21L12 17.6L5.7 21L7 14L2 9.3L9 8.5L12 2Z"
+                      stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="mono-text achieve-year">IIT MADRAS</span>
+                  <h3 class="achieve-title">Hackathon for Smart Student Hostels</h3>
+                  <p class="achieve-desc">Participated in the Smart Student Hostels hackathon organized by IIT Madras,
+                    designing practical prototypes under tight deadlines.</p>
+                </div>
+              </div>
+
+              <div class="achievement-card glow-box">
+                <div class="achievement-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="8" r="5" />
+                    <path d="M8.5 13L7 22L12 19L17 22L15.5 13" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="mono-text achieve-year">2022 HONOR</span>
+                  <h3 class="achieve-title">Best Student Award</h3>
+                  <p class="achieve-desc">Recognized for overall scholastic distinction, discipline, and active
+                    involvement across campus initiatives.</p>
+                </div>
+              </div>
+
+              <div class="achievement-card glow-box">
+                <div class="achievement-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M8 21H16M12 17V21M6 4H18V9C18 12.3137 15.3137 15 12 15C8.68629 15 6 12.3137 6 9V4Z"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M6 6H3V8C3 9.65685 4.34315 11 6 11M18 6H21V8C21 9.65685 19.6569 11 18 11"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="mono-text achieve-year">2022 ATHLETICS</span>
+                  <h3 class="achieve-title">Runner-up, Inter-Zonal Handball Tournament</h3>
+                  <p class="achieve-desc">Earned runner-up honors in the inter-zonal handball tournament through
+                    teamwork, strategic coordination, and resilience.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT -->
+    <section id="contact" class="section-pad contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-index mono-text text-espresso-soft">07 / GET IN TOUCH</span>
+            <h2 class="contact-heading text-espresso">
+              Let&rsquo;s build <span class="font-serif-italic">impactful</span> software together.
+            </h2>
+            <p class="contact-lead">
+              Open to AI/ML internships, research collaborations, and software engineering roles. Connect directly via
+              email, phone, LinkedIn, or GitHub.
+            </p>
+          </div>
+
+          <div class="contact-methods reveal">
+            <div class="contact-row glow-box">
+              <div>
+                <span class="mono-text contact-label">EMAIL</span>
+                <a href="mailto:indhujas.22aid@kongu.edu" class="contact-value">indhujas.22aid@kongu.edu</a>
+              </div>
+              <button type="button" class="copy-btn mono-text" data-copy="indhujas.22aid@kongu.edu">Copy</button>
+            </div>
+
+            <div class="contact-row glow-box">
+              <div>
+                <span class="mono-text contact-label">PHONE</span>
+                <a href="tel:+919514465691" class="contact-value">+91 9514465691</a>
+              </div>
+              <button type="button" class="copy-btn mono-text" data-copy="+91 9514465691">Copy</button>
+            </div>
+
+            <div class="contact-row glow-box">
+              <div>
+                <span class="mono-text contact-label">PROFILES</span>
+                <div class="profile-links">
+                  <a href="https://www.linkedin.com/in/indhuja-selvarasu-ai-kec" target="_blank"
+                    rel="noopener noreferrer">LinkedIn &nearr;</a>
+                  <a href="https://github.com/Indhuja-s" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono-text footer-copy">&copy; <span id="current-year">2026</span> INDHUJA S &middot; AI/ML ENGINEER</p>
+      <div class="footer-palette" aria-label="Color Palette">
+        <span class="swatch-label mono-text">PALETTE</span>
+        <span class="swatch" style="background-color: #F3F0FA;" title="#F3F0FA"></span>
+        <span class="swatch" style="background-color: #E4DDF5;" title="#E4DDF5"></span>
+        <span class="swatch" style="background-color: #493A68;" title="#493A68"></span>
+        <span class="swatch" style="background-color: #9678C7;" title="#9678C7"></span>
+      </div>
+      <a href="#hero" class="back-top mono-text">BACK TO TOP &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card glow-box">
+      <div class="modal-head">
+        <span class="mono-text text-cream" id="modal-category">PROJECT</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-section">
+        <h4 class="mono-text modal-subhead">KEY IMPLEMENTATION HIGHLIGHTS</h4>
+        <ul class="modal-list" id="modal-highlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h4 class="mono-text modal-subhead">TECHNOLOGIES &amp; METHODS</h4>
+        <div class="project-tags" id="modal-tags"></div>
+      </div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
