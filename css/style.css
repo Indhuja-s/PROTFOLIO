@@ -1303,24 +1303,6 @@ button {
   color: var(--text-main);
 }
 
-.footer-palette {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.swatch-label {
-  color: var(--text-muted);
-  font-size: 0.7rem;
-}
-
-.swatch {
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  border: 1px solid rgba(73, 58, 104, 0.35);
-}
-
 .back-top {
   color: var(--text-main);
   font-weight: 700;
