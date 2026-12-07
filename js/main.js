@@ -70,6 +70,14 @@
         setDrawerOpen(false);
       }
     });
+
+    document.addEventListener('click', (event) => {
+      if (mobileDrawer.hidden) return;
+      const headerEl = document.getElementById('site-header');
+      if (headerEl && !headerEl.contains(event.target)) {
+        setDrawerOpen(false);
+      }
+    });
   }
 
   /* ------------------------------------------------------------------------

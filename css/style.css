@@ -42,7 +42,8 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 84px;
+  scroll-padding-top: 96px;
+  -webkit-text-size-adjust: 100%;
 }
 
 /* Crisp #F3F0FA Page Background with Unique Frosted Glass Ribbon Artwork */
@@ -456,9 +457,19 @@ button {
 /* ==========================================================================
    HERO SECTION & CIRCULAR GLOWING PORTRAIT
    ========================================================================== */
+.hero-grid > *,
+.editorial-split > *,
+.contact-grid > *,
+.project-row-card > *,
+.edu-achieve-grid > *,
+.skills-bento-grid > *,
+.achievement-card > div {
+  min-width: 0;
+}
+
 .hero-section {
   position: relative;
-  padding-block: clamp(56px, 7vw, 92px);
+  padding-block: clamp(28px, 6vw, 92px);
 }
 
 .hero-grid {
@@ -472,6 +483,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  max-width: 100%;
   padding: 8px 16px;
   border-radius: var(--radius-pill);
   border: 1px solid var(--border-card);
@@ -493,9 +505,10 @@ button {
   display: flex;
   flex-direction: column;
   line-height: 0.98;
-  font-size: clamp(2.5rem, 5.2vw, 4.5rem);
+  font-size: clamp(1.95rem, 6.2vw, 4.5rem);
   letter-spacing: -0.025em;
   color: var(--text-main);
+  overflow-wrap: break-word;
 }
 
 .hero-title .font-serif-italic {
@@ -561,14 +574,16 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 18px;
+  width: 100%;
+  max-width: 400px;
+  padding: 16px;
 }
 
 .portrait-glow-aura {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: clamp(296px, 34vw, 396px);
+  width: min(76vw, clamp(260px, 34vw, 396px));
   aspect-ratio: 1 / 1;
   transform: translate(-50%, -56%);
   border-radius: 50%;
@@ -587,7 +602,7 @@ button {
 .portrait-orbit-ring {
   position: absolute;
   top: 6px;
-  width: clamp(288px, 33vw, 382px);
+  width: min(74vw, clamp(252px, 33vw, 382px));
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   border: 1.5px dashed rgba(150, 120, 199, 0.65);
@@ -601,7 +616,7 @@ button {
   position: relative;
   z-index: 2;
   margin: 0;
-  width: clamp(264px, 30vw, 352px);
+  width: min(68vw, clamp(232px, 30vw, 352px));
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   overflow: hidden;
@@ -1537,6 +1552,18 @@ button {
 }
 
 @media (max-width: 768px) {
+  html {
+    scroll-padding-top: 84px;
+  }
+
+  .section-pad {
+    padding-block: 52px;
+  }
+
+  .hero-content {
+    text-align: left;
+  }
+
   .skills-bento-grid {
     grid-template-columns: 1fr;
   }
@@ -1555,17 +1582,104 @@ button {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 540px) {
   .container {
-    width: min(100% - 28px, 1180px);
+    width: min(100% - 24px, 1440px);
   }
 
-  .kpi-strip {
-    grid-template-columns: 1fr;
+  .site-header {
+    padding-block: 10px 4px;
+  }
+
+  .nav-inner {
+    padding: 8px 12px;
+  }
+
+  .brand-monogram {
+    width: 34px;
+    height: 34px;
+    font-size: 0.86rem;
+    border-radius: 10px;
+  }
+
+  .brand-text {
+    font-size: 0.94rem;
+  }
+
+  .eyebrow-pill {
+    padding: 6px 12px;
+    margin-bottom: 18px;
+  }
+
+  .eyebrow-pill .mono-text {
+    font-size: 0.68rem;
   }
 
   .hero-cta-row .btn {
     width: 100%;
+  }
+
+  .social-chip {
+    font-size: 0.8rem;
+    padding: 8px 12px;
+  }
+
+  .portrait-circle-stage {
+    padding: 10px 6px;
+  }
+
+  .portrait-badge-pill {
+    width: min(100%, 310px);
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .kpi-strip {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .kpi-card {
+    padding: 12px 8px;
+    text-align: center;
+  }
+
+  .kpi-value {
+    font-size: 1.25rem;
+  }
+
+  .kpi-label {
+    font-size: 0.64rem;
+  }
+
+  .project-row-head {
+    gap: 12px;
+  }
+
+  .project-index-num {
+    font-size: 1.75rem;
+  }
+
+  .project-row-visual {
+    padding: 16px;
+  }
+
+  .timeline-list {
+    padding-left: 18px;
+  }
+
+  .timeline-marker {
+    left: -18px;
+  }
+
+  .timeline-card,
+  .achievement-card,
+  .skill-bento-card {
+    padding: 18px;
+  }
+
+  .achievement-card {
+    gap: 14px;
   }
 
   .contact-row {
@@ -1573,8 +1687,37 @@ button {
     align-items: flex-start;
   }
 
+  .copy-btn {
+    min-height: 40px;
+    padding: 8px 18px;
+  }
+
+  .profile-badge-link {
+    min-height: 42px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .toast {
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .kpi-strip {
+    grid-template-columns: 1fr;
+  }
+
   .portrait-badge-pill {
-    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
   }
 }
 
